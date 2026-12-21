@@ -15,13 +15,12 @@ Beyond coding, I enjoy learning with others and sharing what I discover through 
   </a>
 </p>
 
-<!--
-## 🚀 Recent Projects
-- [App Name](APP_URL) — A short description of what the app does.
-- [App Name](APP_URL) — A short description of what the app does.
--->
-
 ## 📝 Blog & Communities
 - 📘 [Hatena Blog](https://hisakit.hatenablog.com)
 - 🧑‍💻 [Kashiwa.rb - 柏のRubyコミュニティ](https://kashiwarb.connpass.com/)
 - 📑 [Speaker Deck - 登壇スライド](https://speakerdeck.com/tomitahisaki)
+
+## 🚀 Personal Projects
+- [Dotfiles](https://github.com/HisakeyT/dotfiles) — My development environment and editor configuration.
+- [Visual Security Lab](https://hisakeyt.github.io/visual-security-lab/)
+- [Mahjong Score Calculator](https://hisakeyt.github.io/mahjong-score-calculator/)
