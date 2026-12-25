@@ -17,9 +17,10 @@ Beyond coding, I enjoy learning with others and sharing what I discover through 
 
 ## 📊 GitHub Stats
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HisakeyT&layout=compact&theme=transparent&langs_count=8)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HisakeyT&show_icons=true&theme=transparent)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HisakeyT&amp;layout=compact&amp;theme=transparent&amp;langs_count=8" alt="Top Languages" width="250" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HisakeyT&amp;show_icons=true&amp;theme=transparent" alt="GitHub Stats" width="390" />
+</p>
 
 ## 📝 Blog & Communities
 - 📘 [Hatena Blog](https://hisakit.hatenablog.com)
