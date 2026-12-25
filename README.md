@@ -15,6 +15,12 @@ Beyond coding, I enjoy learning with others and sharing what I discover through 
   </a>
 </p>
 
+## 📊 GitHub Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HisakeyT&layout=compact&theme=transparent&langs_count=8)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HisakeyT&show_icons=true&theme=transparent)
+
 ## 📝 Blog & Communities
 - 📘 [Hatena Blog](https://hisakit.hatenablog.com)
 - 🧑‍💻 [Kashiwa.rb - 柏のRubyコミュニティ](https://kashiwarb.connpass.com/)
