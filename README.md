@@ -37,6 +37,4 @@ Beyond coding, I enjoy learning with others and sharing what I discover through 
 - [Ashiato](https://github.com/HisakeyT/ashiato_backpacker_platform) — A travel planning and sharing platform for backpackers, built with Go and React.
 
 ### 🛠️ Developer Tools & Learning
-- [Annotrax](https://github.com/HisakeyT/annotrax) — A lightweight CLI for finding TODO, FIXME, and other annotation comments.
-- [Go Lab](https://github.com/HisakeyT/go-lab) — A hands-on project for exploring Go and middleware internals.
 - [Dotfiles](https://github.com/HisakeyT/dotfiles) — My development environment and editor configuration.
